@@ -52,6 +52,6 @@ scrcpyのウィンドウを出さず、Android画面と音声をOBSへ直接入�
 
 無線adb端末が複数ある場合は `config.txt` の `SerialContains` に使いたい端末のシリアル一部を書いてください。
 
-録画音声はOpus送信＋受信latency=500版で確認済み。OBS音声ソースは「Sync appsink to clock (audio)」オフ、「Disable buffering in OBS」「Drop audio when sink is not fast enough」オンで確認した。
+録画音声はOpus送信＋受信latency=500版で確認済み。OBS音声ソースは「Sync appsink to clock (audio)」オン、「Disable buffering in OBS」「Drop audio when sink is not fast enough」オンで確認した。
 
 音声は二系統：生PCM/L16（UDP 5008、`obs/audio_pipeline.txt`）をモニターのみ、Opus（UDP 5010、`obs/audio_recording_pipeline.txt`）を録画用（モニタリングオフ）にする。
