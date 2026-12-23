@@ -7,6 +7,7 @@ scrcpyのウィンドウを出さず、Android画面と音声をOBSへ直接入�
 - [scrcpy](https://github.com/Genymobile/scrcpy/releases) 5.0.1（adb.exeとscrcpy-serverがあるフォルダ）
 - [GStreamer](https://gstreamer.freedesktop.org/download/) MinGW版ランタイム
 - OBS Studio + [obs-gstreamer](https://github.com/fzwoch/obs-gstreamer)プラグイン
+  - GStreamerの`bin`フォルダ（例: `C:\Program Files\gstreamer\1.0\mingw_x86_64\bin`）をWindowsの環境変数`PATH`に追加し、OBSを再起動すること。追加しないとプラグインが読み込まれず、GStreamer Sourceが表示されない場合がある
 - Android端末のUSBデバッグ許可
 
 ## 使い方
