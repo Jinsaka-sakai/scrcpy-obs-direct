@@ -4,9 +4,9 @@ scrcpyのウィンドウを出さず、Android画面と音声をOBSへ直接入�
 
 ## ダウンロード
 
-1. このページ上部の緑色の「Code」ボタンを押す
-2. 「Download ZIP」を選んでzipをダウンロードする
-3. zipを展開する（`scrcpy-obs-direct-main` フォルダができる）
+1. このページ右側（スマホでは下の方）の「Releases」から最新版を開く
+2. `scrcpy-obs-direct.zip` をダウンロードする
+3. zipを展開する（`scrcpy-obs-direct` フォルダができる）
 
 展開したフォルダがそのままアプリ一式です。フォルダ名は好きに変えて大丈夫です。
 
