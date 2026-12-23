@@ -2,6 +2,14 @@
 
 scrcpyのウィンドウを出さず、Android画面と音声をOBSへ直接入れる小さなアプリです。
 
+## ダウンロード
+
+1. このページ上部の緑色の「Code」ボタンを押す
+2. 「Download ZIP」を選んでzipをダウンロードする
+3. zipを展開する（`scrcpy-obs-direct-main` フォルダができる）
+
+展開したフォルダがそのままアプリ一式です。フォルダ名は好きに変えて大丈夫です。
+
 ## 必要なもの
 
 - [scrcpy](https://github.com/Genymobile/scrcpy/releases) 5.0.1（adb.exeとscrcpy-serverがあるフォルダ）
@@ -20,7 +28,7 @@ scrcpyのウィンドウを出さず、Android画面と音声をOBSへ直接入�
    - フォルダ内のscrcpyがDownloadsより優先される
 2. `check.bat` をダブルクリックして、scrcpy・GStreamer・端末が見つかるか確認する
 3. 見つからない場合は `config.txt` にパスを書く
-   - 例: `ScrcpyDir=F:\alprg\Downloads\scrcpy-win64-v5.0.1\scrcpy-win64-v5.0.1`
+   - 例: `ScrcpyDir=C:\path\to\scrcpy-win64-v5.0.1\scrcpy-win64-v5.0.1`
    - 例: `GstLaunch=C:\Program Files\gstreamer\1.0\mingw_x86_64\bin\gst-launch-1.0.exe`
    - 端末が複数ある場合は `Serial=...` も書く
 4. OBSで映像用と音声用に別々のGStreamer Sourceを作る（映像と音声を1つのPipelineにまとめない）
