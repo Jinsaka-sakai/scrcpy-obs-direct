@@ -1,0 +1,1 @@
+udpsrc port=5006 buffer-size=67108864 ! application/x-rtp,media=video,encoding-name=H264,payload=96,clock-rate=90000 ! rtph264depay wait-for-keyframe=true ! h264parse ! avdec_h264 ! videoconvert ! video.

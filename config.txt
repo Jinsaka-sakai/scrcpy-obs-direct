@@ -1,0 +1,13 @@
+# scrcpy-obs-direct config
+# 空欄なら自動検出します。見つからない場合だけパスを書いてください。
+ScrcpyDir=
+GstLaunch=
+Serial=
+VideoBitRate=16000000
+MaxFps=60
+VideoRtpPort=5006
+AudioRtpPort=5008
+TcpPort=12345
+ServerVersion=
+Connection=auto
+SerialContains=

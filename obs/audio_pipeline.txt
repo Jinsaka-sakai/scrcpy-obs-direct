@@ -1,0 +1,1 @@
+udpsrc port=5008 buffer-size=67108864 ! application/x-rtp,media=audio,encoding-name=L16,payload=97,clock-rate=48000,channels=2 ! rtpjitterbuffer latency=200 drop-on-latency=false ! rtpL16depay ! audioconvert ! audioresample ! audio.

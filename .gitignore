@@ -1,0 +1,5 @@
+scrcpy/
+scrcpy-win64-*/
+adb.exe
+scrcpy-server
+*.dll
