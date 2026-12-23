@@ -28,7 +28,7 @@ function Find-ScrcpyDir {
         $candidates += $_.FullName
         Get-ChildItem -LiteralPath $_.FullName -Directory -Filter "scrcpy*" -ErrorAction SilentlyContinue | ForEach-Object { $candidates += $_.FullName }
     }
-    foreach ($base in @("$env:USERPROFILE\Downloads", "F:\alprg\Downloads", "D:\Downloads")) {
+    foreach ($base in @("$env:USERPROFILE\Downloads", "D:\Downloads")) {
         if (Test-Path -LiteralPath $base) {
             Get-ChildItem -LiteralPath $base -Directory -Filter "scrcpy*" -ErrorAction SilentlyContinue | ForEach-Object {
                 $candidates += $_.FullName
