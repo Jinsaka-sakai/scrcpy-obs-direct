@@ -4,9 +4,9 @@ scrcpyのウィンドウを出さず、Android画面と音声をOBSへ直接入�
 
 ## 必要なもの
 
-- scrcpy 5.0.1（adb.exeとscrcpy-serverがあるフォルダ）
-- GStreamer MinGW版ランタイム
-- OBS Studio + obs-gstreamerプラグイン
+- [scrcpy](https://github.com/Genymobile/scrcpy/releases) 5.0.1（adb.exeとscrcpy-serverがあるフォルダ）
+- [GStreamer](https://gstreamer.freedesktop.org/download/) MinGW版ランタイム
+- OBS Studio + [obs-gstreamer](https://github.com/fzwoch/obs-gstreamer)プラグイン
 - Android端末のUSBデバッグ許可
 
 ## 使い方
